@@ -1,0 +1,16 @@
+seed: 42
+data:
+  raw_path: data/raw/datasefull.csv
+  text_col: text
+  label_col: topic_id
+  split_col: example_id
+  encoding: utf-8-sig
+model:
+  name: cointegrated/rubert-tiny2
+  max_length: 128
+  num_labels: 9
+train:
+  epochs: 5
+  lr: 2.0e-5
+  batch_size: 16
+threshold: 0.60
