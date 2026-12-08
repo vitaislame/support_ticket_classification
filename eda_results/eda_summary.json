@@ -1,0 +1,19 @@
+{
+    "dataset_size": 8730,
+    "number_of_classes": 9,
+    "train_size": 6226,
+    "validation_size": 1249,
+    "test_size": 1255,
+    "train_percentage": 71.32,
+    "validation_percentage": 14.31,
+    "test_percentage": 14.38,
+    "min_words": 6,
+    "median_words": 18.0,
+    "max_words": 30,
+    "duplicate_example_ids": 0,
+    "duplicate_texts": 0,
+    "scenario_overlap_train_val": 0,
+    "scenario_overlap_train_test": 0,
+    "scenario_overlap_val_test": 0,
+    "pilot_examples_excluded": 270
+}
