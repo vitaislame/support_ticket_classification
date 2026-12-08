@@ -1,9 +1,109 @@
-__pycache__/ 
-*.py[cod] 
-.venv/ 
-venv/ 
-data/raw/*.csv 
-results/model/* 
-*.pt 
-*.bin 
-.ipynb_checkpoints/ 
+
+# ==========================================
+# PYTHON
+# ==========================================
+
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# ==========================================
+# JUPYTER NOTEBOOK
+# ==========================================
+
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# ==========================================
+# IDE AND OS
+# ==========================================
+
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# ==========================================
+# ENVIRONMENT VARIABLES AND SECRETS
+# ==========================================
+
+.env
+.env.*
+!.env.example
+
+# ==========================================
+# HUGGING FACE
+# ==========================================
+
+# Hugging Face cache
+.cache/
+huggingface/
+transformers/
+
+# Local Hugging Face downloads
+hf_cache/
+hf_models/
+
+# ==========================================
+# PYTORCH AND MODEL CHECKPOINTS
+# ==========================================
+
+# Model weights
+*.pt
+*.pth
+*.ckpt
+*.bin
+*.safetensors
+*.onnx
+
+# Training checkpoints
+checkpoints/
+runs/
+
+# ==========================================
+# DATASETS
+# ==========================================
+
+# Ignore generated data, but preserve directories
+data/raw/*
+data/interim/*
+data/processed/*
+
+!data/raw/.gitkeep
+!data/interim/.gitkeep
+!data/processed/.gitkeep
+
+# ==========================================
+# EXPERIMENT OUTPUTS
+# ==========================================
+
+logs/
+*.log
+tensorboard/
+wandb/
+
+# ==========================================
+# TEMPORARY FILES
+# ==========================================
+
+tmp/
+temp/
+*.tmp
