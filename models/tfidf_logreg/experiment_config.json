@@ -1,0 +1,28 @@
+{
+  "model_name": "TF-IDF + Logistic Regression",
+  "model_file": "tfidf_logreg_baseline.joblib",
+  "model_type": "TF-IDF word + char n-grams with Logistic Regression",
+  "threshold": 0.5,
+  "threshold_selection": "Selected using validation; not tuned on test",
+  "vectorizer": {
+        "word_ngram_range": [1, 2],
+        "char_ngram_range": [3, 5]
+    },
+  "classifier": {
+        "type": "LogisticRegression",
+        "C": 2.0,
+        "max_iter": 2000,
+        "solver": "lbfgs"
+    },
+  "random_state": 42,
+  "test_metrics": {
+    "accuracy": 0.9625,
+    "macro_f1": 0.9711,
+    "coverage": 0.9243,
+    "manual_rate": 0.0757,
+    "auto_count": 1160,
+    "manual_count": 95,
+    "auto_errors": 35,
+    "selective_macro_f1": 0.9774
+  }
+}
