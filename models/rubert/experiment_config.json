@@ -1,0 +1,19 @@
+{
+    "model_name": "ai-forever/ruBert-base",
+    "model_type": "RuBERT",
+    "experiment": "R3",
+    "max_length": 32,
+    "learning_rate": 2e-05,
+    "batch_size": 16,
+    "num_epochs": 4,
+    "best_epoch": 1,
+    "loss": "CrossEntropyLoss",
+    "training_regime": "full_fine_tuning",
+    "random_seed": 42,
+    "num_labels": 9,
+    "validation_accuracy": 0.980785,
+    "validation_macro_f1": 0.978827,
+    "test_accuracy": 0.9665,
+    "test_macro_f1": 0.9731,
+    "threshold": 0.5
+}
