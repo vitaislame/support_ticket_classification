@@ -38,9 +38,21 @@ if st.button("Классифицировать", type="primary"):
                 
                 st.success("Обращение обработано!")
                 
-                                               # Красиво отображаем результат
+                # Красиво отображаем результат
                 st.markdown(f"### Тема обращения: **{result['topic_id']} — {result['category']}**")
                 st.markdown(f"**Уверенность модели:** `{result['confidence']:.2%}`")
+
+                # Слайдер для настройки порога
+                custom_threshold = st.slider("Порог уверенности для ручной проверки", min_value=0.0, max_value=1.0, value=0.5, step=0.05)
+                
+                # Переопределяем решение на основе нового порога
+                is_needs_human = result['confidence'] < custom_threshold
+
+                # Показываем решение: авто или ручная проверка
+                if is_needs_human:
+                    st.error(f" **Решение:** Отправить на ручную классификацию.\n\nУверенность ({result['confidence']:.2%}) ниже установленного порога ({custom_threshold:.2f}).")
+                else:
+                    st.info(f" **Решение:** Автоматическая маршрутизация.\n\nУверенность ({result['confidence']:.2%}) выше установленного порога ({custom_threshold:.2f}).")
                 
                 # Показываем решение: авто или ручная проверка
                 if result['needs_human']:
