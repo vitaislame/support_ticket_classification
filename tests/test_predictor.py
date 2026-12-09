@@ -1,3 +1,7 @@
+import sys
+import os
+sys.path.insert(0, os.path.abspath(os.path.join(os.path.dirname(__file__), '..')))
+
 from src.predictors.tfidf_predictor import (classify_ticket as classify_tfidf)
 from src.predictors.rubert_predictor import (classify_ticket as classify_rubert)
 
