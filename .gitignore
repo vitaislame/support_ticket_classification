@@ -30,7 +30,6 @@ htmlcov/
 # ==========================================
 
 .ipynb_checkpoints/
-*/.ipynb_checkpoints/
 
 # ==========================================
 # IDE AND OS
@@ -73,6 +72,9 @@ hf_models/
 *.bin
 *.safetensors
 *.onnx
+
+# Allow RuBERT model weights (tracked with Git LFS)
+!models/rubert/*.safetensors
 
 # Training checkpoints
 checkpoints/
