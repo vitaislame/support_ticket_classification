@@ -38,12 +38,9 @@ if st.button("Классифицировать", type="primary"):
                 
                 st.success("Обращение обработано!")
                 
-                # Красиво отображаем результат в две колонки
-                col1, col2 = st.columns(2)
-                with col1:
-                    st.metric(label="Тема обращения", value=f"{result['topic_id']} — {result['category']}")
-                with col2:
-                    st.metric(label="Уверенность модели", value=f"{result['confidence']:.2%}")
+                                               # Красиво отображаем результат
+                st.markdown(f"### Тема обращения: **{result['topic_id']} — {result['category']}**")
+                st.markdown(f"**Уверенность модели:** `{result['confidence']:.2%}`")
                 
                 # Показываем решение: авто или ручная проверка
                 if result['needs_human']:
