@@ -5,7 +5,7 @@ import pandas as pd
 
 def test_no_leakage_between_splits():
     """Проверяет, что variant_group_id не пересекаются между train, val и test."""
-    df = pd.read_csv('data/raw/datasefull.csv', encoding='utf-8-sig')
+    df = pd.read_csv('data/datasetfull.csv', encoding='utf-8-sig')
     
     train_groups = set(df[df['example_id'].str.startswith('E1-train')]['variant_group_id'])
     val_groups = set(df[df['example_id'].str.startswith('E1-validation')]['variant_group_id'])
