@@ -1,4 +1,5 @@
-from src.predictors.tfidf_predictor import classify_ticket
+from src.predictors.tfidf_predictor import (classify_ticket as classify_tfidf)
+from src.predictors.rubert_predictor import (classify_ticket as classify_rubert)
 
 # result = classify_ticket(
 #     "Не могу войти в свой аккаунт"
@@ -17,5 +18,8 @@ prompts = [
 ]
 
 for i in range(len(prompts)):
-    print(classify_ticket(prompts[i]))
+    print("baseline: ", classify_tfidf(prompts[i]))
+    print("ruBert: ", classify_rubert(prompts[i]))
+    print("\n")
+    
 
