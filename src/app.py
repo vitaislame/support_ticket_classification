@@ -11,7 +11,7 @@ from src.predictors.rubert_predictor import classify_ticket as classify_rubert
 # Настройка страницы
 st.set_page_config(page_title="Классификатор обращений", page_icon="🎫", layout="centered")
 
-st.title("🎫 Классификация обращений в поддержку")
+st.title(" Классификация обращений в поддержку")
 st.markdown("Введите текст обращения, чтобы определить его тему и необходимость ручной проверки.")
 
 # --- БОКОВАЯ ПАНЕЛЬ (Сайдбар) ---
