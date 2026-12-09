@@ -54,11 +54,7 @@ if st.button("Классифицировать", type="primary"):
                 else:
                     st.info(f" **Решение:** Автоматическая маршрутизация.\n\nУверенность ({result['confidence']:.2%}) выше установленного порога ({custom_threshold:.2f}).")
                 
-                # Показываем решение: авто или ручная проверка
-                if result['needs_human']:
-                    st.error(f" **Решение:** Отправить на ручную классификацию.\n\nУверенность ниже порога ({result['threshold']:.2f}).")
-                else:
-                    st.info(f" **Решение:** Автоматическая маршрутизация.\n\nУверенность выше порога ({result['threshold']:.2f}).")
+                
                     
             except FileNotFoundError as e:
                 st.error(f"Ошибка: Не найдены файлы модели. Убедитесь, что папки `models/rubert` и `models/tfidf_logreg` существуют. Детали: {e}")
