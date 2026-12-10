@@ -1,5 +1,5 @@
 ﻿experiment,description,max_length,class_weights,best_epoch,accuracy,macro_f1
-R1,"Full fine-tuning, обычная loss",48,False,4,0.967974,0.962359
-R2,"Full fine-tuning, weighted loss",48,True,1,0.97438,0.970531
+R1,"Full fine-tuning, обычная loss",48,False,2,0.969576 ,0.964432 
+R2,"Full fine-tuning, weighted loss",48,True,1,0.979984 ,0.978690 
 R3,"Full fine-tuning, обычная loss",32,False,1,0.980785,0.978827
 R4,"Frozen Encoder, обычная loss",48,False,4,0.616493,0.615436
